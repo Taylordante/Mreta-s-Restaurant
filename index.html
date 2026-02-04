@@ -1,0 +1,1217 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <title>Kibandaski Restaurant-Page</title>
+  <meta name="description" content="">
+  <meta name="keywords" content="">
+
+  <!-- Favicons -->
+  <link href="assets/img/favicon.png" rel="icon">
+  <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com" rel="preconnect">
+  <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+
+  <!-- Vendor CSS Files -->
+  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link href="assets/vendor/aos/aos.css" rel="stylesheet">
+  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
+
+  <!-- Main CSS File -->
+  <link href="assets/css/main.css" rel="stylesheet">
+
+  <!-- =======================================================
+  * Template Name: NiceRestaurant
+  * Template URL: https://bootstrapmade.com/nice-restaurant-bootstrap-template/
+  * Updated: Jun 06 2025 with Bootstrap v5.3.6
+  * Author: BootstrapMade.com
+  * License: https://bootstrapmade.com/license/
+  ======================================================== -->
+</head>
+
+<body class="index-page">
+
+  <header id="header" class="header d-flex align-items-center sticky-top">
+    <div class="container position-relative d-flex align-items-center justify-content-between">
+
+      <a href="index.html" class="logo d-flex align-items-center me-auto me-xl-0">
+        <!-- Uncomment the line below if you also wish to use an image logo -->
+        <!-- <img src="assets/img/logo.webp" alt=""> -->
+        <i class="bi bi-fork-knife"></i>
+        <h1 class="sitename">Kibandaski Restaurant</h1>
+      </a>
+
+      <nav id="navmenu" class="navmenu">
+        <ul>
+          <li><a href="#hero" class="active">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#menu">Menu</a></li>
+          <li><a href="#book-a-table">Book a Table</a></li>
+          <li><a href="#chefs">Chefs</a></li>
+          <li><a href="#events">Events</a></li>
+          <li class="dropdown"><a href="#"><span>Dropdown</span> <i class="bi bi-chevron-down toggle-dropdown"></i></a>
+            <ul>
+              <li><a href="#">Dropdown 1</a></li>
+              <li class="dropdown"><a href="#"><span>Deep Dropdown</span> <i class="bi bi-chevron-down toggle-dropdown"></i></a>
+                <ul>
+                  <li><a href="#">Deep Dropdown 1</a></li>
+                  <li><a href="#">Deep Dropdown 2</a></li>
+                  <li><a href="#">Deep Dropdown 3</a></li>
+                  <li><a href="#">Deep Dropdown 4</a></li>
+                  <li><a href="#">Deep Dropdown 5</a></li>
+                </ul>
+              </li>
+              <li><a href="#">Dropdown 2</a></li>
+              <li><a href="#">Dropdown 3</a></li>
+              <li><a href="#">Dropdown 4</a></li>
+            </ul>
+          </li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+        <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
+      </nav>
+
+      <a class="btn-getstarted d-none d-sm-block" href="#book-a-table">Book a Table</a>
+
+    </div>
+  </header>
+
+  <main class="main">
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero section">
+      <div class="container-fluid hero-container" data-aos="fade-up">
+        <div class="row g-0 align-items-center">
+          <div class="col-lg-6 content-col">
+            <div class="content-wrapper">
+              <div class="status-badge">Reservations Open</div>
+              <h2>Experience the best Meals.</h2>
+              <p>Indulge in an elevated stay where every detail is thoughtfully curated to exceed expectations. Our luxury hotel offers impeccable personalized service, from discreet concierge assistance and seamless private transfers to refined dining experiences crafted by world-class chefs.</p>
+
+              <div class="opening-hours" data-aos="fade-up" data-aos-delay="500">
+                <i class="bi bi-clock"></i>
+                <span>Open Daily: 24/7 Services offered</span>
+              </div>
+
+              <div class="btn-group">
+                <a href="#book-a-table" class="btn btn-book">Book a Table</a>
+                <a href="#menu" class="btn btn-menu">Explore Our Menu</a>
+              </div>
+
+              <div class="social-links">
+                <a href="#"><i class="bi bi-facebook"></i></a>
+                <a href="#"><i class="bi bi-instagram"></i></a>
+                <a href="#"><i class="bi bi-twitter"></i></a>
+                <a href="#"><i class="bi bi-youtube"></i></a>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-6 swiper-col">
+            <div class="swiper hero-swiper init-swiper" data-aos="zoom-out" data-aos-delay="100">
+              <script type="application/json" class="swiper-config">
+                {
+                  "loop": true,
+                  "speed": 800,
+                  "autoplay": {
+                    "delay": 5000
+                  },
+                  "effect": "fade",
+                  "slidesPerView": 1,
+                  "navigation": {
+                    "nextEl": ".swiper-button-next",
+                    "prevEl": ".swiper-button-prev"
+                  }
+                }
+              </script>
+              <div class="swiper-wrapper">
+                <div class="swiper-slide">
+                  <div class="img-container">
+                    <img src="assets/food1.jpeg" alt="Restaurant Ambience">
+                  </div>
+                </div>
+                <div class="swiper-slide">
+                  <div class="img-container">
+                    <img src="assets/food2.jpeg" alt="Signature Dish">
+                  </div>
+                </div>
+                <div class="swiper-slide">
+                  <div class="img-container">
+                    <img src="assets/food3.jpeg" alt="Expert Chefs">
+                  </div>
+                </div>
+              </div>
+              <div class="swiper-button-next"></div>
+              <div class="swiper-button-prev"></div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+
+    </section><!-- /Hero Section -->
+
+    <!-- About Section -->
+    <section id="about" class="about section">
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="row align-items-center gy-4">
+          <div class="col-lg-6" data-aos="fade-up" data-aos-delay="200">
+            <div class="about-content">
+              <h3>Our Culinary Journey</h3>
+              <p class="fst-italic">A Curated Culinary Experience</p>
+              <p>Our culinary journey is an invitation to savor artistry, heritage, and innovation in every detail. Guided by master chefs, each dish is thoughtfully crafted using the finest seasonal ingredients, blending global inspiration with refined local flavors. From elegant dining rooms to intimate bespoke experiences, every moment is designed to delight the senses and transform each meal into a memorable expression of luxury and taste.</p>
+
+              <div class="chef-signature mt-4">
+                <div class="row align-items-center">
+                  <div class="col-auto">
+                    <img src="assets/chef.jpeg" class="chef-avatar rounded-circle" alt="Chef Portrait">
+                  </div>
+                  <div class="col">
+                    <p class="chef-message mb-2">"In this hotel, the chef views service not merely as a transaction but as an immersive,
+contextual experience where culinary artistry and hospitality converge. To an executive chef, true excellence is defined by anticipating guest needs—such as remembering a preferred dish or dietary requirement—before they are even voiced."</p>
+                    <p class="chef-name">Chief Executive Chef</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-6" data-aos="zoom-in" data-aos-delay="300">
+            <div class="about-image-wrapper">
+              <img src="assets/hotel.jpeg" class="img-fluid main-image shadow w-100" alt="Restaurant Interior">
+              <img src="assets/hotel1.jpeg" class="img-fluid accent-image shadow w-50" alt="Chef Preparing Food">
+              <span class="establishment-year d-flex align-items-center justify-content-center text-center">Est. 2005</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="row mt-5 pt-4 features-section">
+          <div class="col-lg-3 col-md-6 mb-4" data-aos="fade-up" data-aos-delay="200">
+            <div class="feature-box">
+              <div class="feature-icon">
+                <i class="bi bi-award"></i>
+              </div>
+              <h4>Fun Moments.</h4>
+              <p>Sunlit mornings by the pool turned into laughter-filled afternoons, with chilled drinks arriving just as the music swelled. Plush lounges, impeccable service, and spontaneous treats made every moment feel effortless, whether it was a late-night dessert in the lobby or a quiet sunrise on a private balcony.</p>
+            </div>
+          </div>
+
+          <div class="col-lg-3 col-md-6 mb-4" data-aos="fade-up" data-aos-delay="400">
+            <div class="feature-box">
+              <div class="feature-icon">
+                <i class="bi bi-wifi"></i>
+              </div>
+              <h4>Free Wifi</h4>
+              <p>Enjoy the convenience of complimentary high-speed Wi-Fi throughout the hotel, making it easy to stay connected whether you’re traveling for business or leisure. Our free Wi-Fi is available in all guest rooms and public areas, allowing you to stream, work, video call, or browse without interruption.</p>
+            </div>
+          </div>
+
+          <div class="col-lg-3 col-md-6 mb-2 w-50" data-aos="fade-up" data-aos-delay="500">
+            <div class="feature-box">
+              <div class="feature-icon">
+                <i class="bi bi-emoji-smile"></i>
+              </div>
+              <h4>Kids Playing Ground.</h4>
+              <p>The hotel’s kids’ playground is a bright and welcoming space designed to keep young guests happy, active, and entertained. With safe, modern play equipment, soft flooring, and plenty of room to run and explore, it offers children a fun place to play while parents relax nearby</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="row mt-3">
+          <div class="col-lg-12" data-aos="fade-up" data-aos-delay="200">
+            <div class="stats-container">
+              <div class="stat-item">
+                <span class="stat-number"><span data-purecounter-start="0" data-purecounter-end="50" data-purecounter-duration="0" class="purecounter">50</span>+</span>
+                <p class="stat-label">Years Experience</p>
+              </div>
+
+              <div class="stat-item">
+                <span class="stat-number"><span data-purecounter-start="0" data-purecounter-end="60" data-purecounter-duration="0" class="purecounter">5</span></span>
+                <p class="stat-label">Expert Chefs</p>
+              </div>
+
+              <div class="stat-item">
+                <span class="stat-number"><span data-purecounter-start="0" data-purecounter-end="30" data-purecounter-duration="0" class="purecounter">3</span></span>
+                <p class="stat-label">Culinary Awards</p>
+              </div>
+
+              <div class="stat-item">
+                <span class="stat-number"><span data-purecounter-start="0" data-purecounter-end="15000" data-purecounter-duration="0" class="purecounter">15000</span>+</span>
+                <p class="stat-label">Happy Customers</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+    </section><!-- /About Section -->
+
+    <!-- Menu Section -->
+    <section id="menu" class="menu section">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Menu</h2>
+        <p>Our Menu features a delightful range of dishes made with fresh ingredients,designed to satisfy every guest's palate.</p>
+      </div><!-- End Section Title -->
+
+      <div class="container" data-aos="fade-up">
+
+        <div class="isotope-layout" data-default-filter="*" data-layout="masonry" data-sort="original-order">
+
+          <div class="menu-filters isotope-filters mb-5">
+            <ul>
+              <li data-filter="*" class="filter-active">All</li>
+              <li data-filter=".filter-starters">Starters</li>
+              <li data-filter=".filter-main">Main Courses</li>
+              <li data-filter=".filter-dessert">Desserts</li>
+              <li data-filter=".filter-drinks">Drinks</li>
+            </ul>
+          </div>
+
+          <div class="menu-container isotope-container row gy-4">
+
+            <!-- Regular Menu Items -->
+            <div class="col-lg-6 isotope-item filter-starters">
+              <div class="menu-item d-flex align-items-center gap-4">
+                <img src="assets/chapati.jpeg" alt="Starter" class="menu-img img-fluid rounded-3">
+                <div class="menu-content">
+                  <h5>Chapati <span class="menu-tag">Vegetarian</span></h5>
+                  <p>Freshly prepared chapati, soft,and perfectly cooked to complement every meal.</p>
+                  <div class="price">sh100</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-lg-6 isotope-item filter-starters">
+              <div class="d-flex menu-item align-items-center gap-4">
+                <img src="assets/ugali.jpeg" alt="Starter" class="menu-img img-fluid rounded-3">
+                <div class="menu-content">
+                  <h5>Ugali <span class="menu-tag">Classic</span></h5>
+                  <p>Our ugali is freshly cooked,firm,and perfectly paired with your choice of dishes.</p>
+                  <div class="price">sh200</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-lg-6 isotope-item filter-main">
+              <div class="d-flex menu-item align-items-center gap-4">
+                <img src="assets/pilau.jpeg" alt="Main Course" class="menu-img img-fluid rounded-3">
+                <div class="menu-content">
+                  <h5>Pilau <span class="menu-tag">Vegetarian</span></h5>
+                  <p>Our hotel's pilau is a fragrant ,slow-cooked rice dish infused with aromantic spices and tender meat,offering a rich,comforting flavor that reflects authentic culinary tradition.</p>
+                  <div class="price">sh400</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-lg-6 isotope-item filter-main">
+              <div class="d-flex menu-item align-items-center gap-4">
+                <img src="assets/drumsticks.jpeg" alt="Main Course" class="menu-img img-fluid rounded-3">
+                <div class="menu-content">
+                  <h5>Roasted Chicken Drumsticks <span class="menu-tag">Chef's Choice</span></h5>
+                  <p>Our chicken drumsticks are perfectly seasoned and cooked until tender and juicy,delivering a satifying balance of crispiness and rich,savory flavor.</p>
+                  <div class="price">sh699</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-lg-6 isotope-item filter-dessert">
+              <div class="d-flex menu-item align-items-center gap-4">
+                <img src="assets/githeri.jpeg" alt="Dessert" class="menu-img img-fluid rounded-3">
+                <div class="menu-content">
+                  <h5>Githeri Special <span class="menu-tag">Dessert meal</span></h5>
+                  <p>Githeri is
+a traditional Kenyan staple dish consisting primarily of a one-pot mixture of maize (corn) and beans. Originating from the Kikuyu people of Central Kenya, it has become a popular, nutritious, and affordable meal across the entire country</p>
+                  <div class="price">sh599</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-lg-6 isotope-item filter-dessert">
+              <div class="d-flex menu-item align-items-center gap-4">
+                <img src="assets/mokimo.jpeg" alt="Dessert" class="menu-img img-fluid rounded-3">
+                <div class="menu-content">
+                  <h5>Mokimo Special <span class="menu-tag">Classic traditional meal</span></h5>
+                  <p>Mukimo is
+a hearty, traditional Kenyan dish primarily made from mashed potatoes mixed with green vegetables (usually pumpkin leaves or spinach), maize (corn), and sometimes beans.</p>
+                  <div class="price">sh399</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-lg-6 isotope-item filter-drinks">
+              <div class="d-flex menu-item align-items-center gap-4">
+                <img src="assets/omlet.jpeg" alt="Drink" class="menu-img img-fluid rounded-3">
+                <div class="menu-content">
+                  <h5>Omelette <span class="menu-tag">Non-Alcoholic</span></h5>
+                  <p>An omelette is
+a classic dish of beaten eggs fried with butter or oil and often folded around savory fillings. Whether you want a Classic French Omelette or a hearty Denver Omelette, the basic technique remains similar. </p>
+                  <div class="price">sh499</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-lg-6 isotope-item filter-drinks">
+              <div class="d-flex menu-item align-items-center gap-4">
+                <img src="assets/smoothie.jpeg" alt="Drink" class="menu-img img-fluid rounded-3">
+                <div class="menu-content">
+                  <h5>Kenyan Smoothie <span class="menu-tag">Non-Alcoholic</span></h5>
+                  <p>Kenyan smoothies
+highlight fresh, local, and tropical ingredients like mango, pineapple, passion fruit, avocado, and unique additions such as baobab or moringa powder</p>
+                  <div class="price">sh495</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <div class="text-center mt-5" data-aos="fade-up">
+          <a href="#" class="download-menu">
+            <i class="bi bi-file-earmark-pdf"></i> Download Full Menu
+          </a>
+        </div>
+
+        <!-- Chef's Specials -->
+        <div class="col-12 mt-5" data-aos="fade-up">
+          <div class="specials-badge">
+            <span><i class="bi bi-award"></i> Chef's Specials</span>
+          </div>
+          <div class="specials-container">
+            <div class="row g-4">
+              <div class="col-md-6">
+                <div class="menu-item special-item">
+                  <div class="menu-item-img">
+                    <img src="assets/lamb%20chops.jpeg" alt="Special Dish" class="img-fluid">
+                    <div class="menu-item-badges">
+                      <span class="badge-special">Special</span>
+                      <span class="badge-vegan">Vegan</span>
+                    </div>
+                  </div>
+                  <div class="menu-item-content">
+                    <h4>Mediterranean Grilled Lamb Shank</h4>
+                    <p>A
+lamb shank is a meaty cut of meat from the lower section of a lamb's leg, specifically below the knee and above the hoof.</p>
+                    <div class="menu-item-price">sh2999</div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6">
+                <div class="menu-item special-item">
+                  <div class="menu-item-img">
+                    <img src="assets/img/restaurant/main-7.webp" alt="Special Dish" class="img-fluid">
+                    <div class="menu-item-badges">
+                      <span class="badge-special">Special</span>
+                      <span class="badge-spicy">Spicy</span>
+                    </div>
+                  </div>
+                  <div class="menu-item-content">
+                    <h4>Signature Goat Steak</h4>
+                    <p>A
+lamb shank is a meaty cut from the lower part of a lamb's leg, located below the knee. Known for being tough but flavorful, it is packed with connective tissue and collagen that transforms into a succulent, "fall-off-the-bone" texture when cooked properly. </p>
+                    <div class="menu-item-price">sh1999</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+    </section><!-- /Menu Section -->
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="testimonials section">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Testimonials</h2>
+        <p>The fabulous, 4 star hotel offers a wonderful ambiance, professional staff and a quality experience. We love the meeting space and all amenities.</p>
+      </div><!-- End Section Title -->
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="swiper init-swiper">
+          <script type="application/json" class="swiper-config">
+            {
+              "loop": true,
+              "speed": 600,
+              "autoplay": {
+                "delay": 5000
+              },
+              "slidesPerView": "auto",
+              "pagination": {
+                "el": ".swiper-pagination",
+                "type": "bullets",
+                "clickable": true
+              },
+              "breakpoints": {
+                "320": {
+                  "slidesPerView": 1,
+                  "spaceBetween": 40
+                },
+                "1200": {
+                  "slidesPerView": 3,
+                  "spaceBetween": 1
+                }
+              }
+            }
+          </script>
+          <div class="swiper-wrapper">
+
+            <div class="swiper-slide">
+              <div class="testimonial-item">
+                <div class="stars">
+                  <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                </div>
+                <p>
+                  Solving a guest's problem effectively builds more loyalty than if the guest had never experienced a problem at all.
+                </p>
+                <div class="profile mt-auto">
+                  <img src="assets/ceo.jpeg" class="testimonial-img" alt="">
+                  <h3>Mreta Goodman</h3>
+                  <h4>Ceo &amp; Founder</h4>
+                </div>
+              </div>
+            </div><!-- End testimonial item -->
+
+            <div class="swiper-slide">
+              <div class="testimonial-item">
+                <div class="stars">
+                  <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                </div>
+                <p>
+A common sentiment among leaders is that "service is transactional," whereas "hospitality is personal".
+                </p>
+                <div class="profile mt-auto">
+                  <img src="assets/designer.jpeg" class="testimonial-img" alt="">
+                  <h3>David Wilsson</h3>
+                  <h4>Designer</h4>
+                </div>
+              </div>
+            </div><!-- End testimonial item -->
+
+            <div class="swiper-slide">
+              <div class="testimonial-item">
+                <div class="stars">
+                  <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                </div>
+                <p>
+"We are Ladies and Gentlemen serving Ladies and Gentlemen," to instill dignity and value in every staff member.
+                </p>
+                <div class="profile mt-auto">
+                  <img src="assets/img/person/person-f-12.webp" class="testimonial-img" alt="">
+                  <h3>Janet Karlis</h3>
+                  <h4>Store Owner</h4>
+                </div>
+              </div>
+            </div><!-- End testimonial item -->
+
+            <div class="swiper-slide">
+              <div class="testimonial-item">
+                <div class="stars">
+                  <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                </div>
+                <p>
+"We are Ladies and Gentlemen serving People," to instill dignity and value in every staff member.
+                </p>
+                <div class="profile mt-auto">
+                  <img src="assets/img/person/person-m-12.webp" class="testimonial-img" alt="">
+                  <h3>Matt Brandon</h3>
+                  <h4>Freelancer</h4>
+                </div>
+              </div>
+            </div><!-- End testimonial item -->
+
+            <div class="swiper-slide">
+              <div class="testimonial-item">
+                <div class="stars">
+                  <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                </div>
+                <p>
+                  "We welcome all to our hotels and we create opportunities for all".
+                </p>
+                <div class="profile mt-auto">
+                  <img src="assets/img/person/person-m-13.webp" class="testimonial-img" alt="">
+                  <h3>John Larson</h3>
+                  <h4>Entrepreneur</h4>
+                </div>
+              </div>
+            </div><!-- End testimonial item -->
+
+          </div>
+          <div class="swiper-pagination"></div>
+        </div>
+
+      </div>
+
+    </section><!-- /Testimonials Section -->
+
+    <!-- Chefs Section -->
+    <section id="chefs" class="chefs section">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Chefs</h2>
+        <p>"Good food, good eating, is all about risk" and that real food is the ingredients, rather than having a list of them.</p>
+      </div><!-- End Section Title -->
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="row">
+          <div class="col-lg-5">
+            <div class="chef-highlight" data-aos="fade-right" data-aos-delay="200">
+              <figure class="chef-image">
+                <img src="assets/img/restaurant/chef-1.webp" class="img-fluid" alt="Executive Chef">
+              </figure>
+              <div class="chef-details">
+                <h3>Executive Chef</h3>
+                <h2>Gabriel Turner</h2>
+                <div class="chef-awards">
+                  <span><i class="bi bi-star-fill"></i> James Beard Award</span>
+                  <span><i class="bi bi-star-fill"></i> Two Michelin Stars</span>
+                </div>
+                <p>"Good food, good eating, is all about risk" and that real food is the ingredients, rather than having a list of them.</p>
+                <div class="chef-signature">
+                  <img src="assets/img/misc/signature-1.webp" alt="Chef Signature">
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-7">
+            <div class="team-container" data-aos="fade-left" data-aos-delay="300">
+              <div class="row g-4">
+                <div class="col-md-6">
+                  <div class="chef-card" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="chef-img">
+                      <img src="assets/chef0.jpeg" class="img-fluid" alt="Chef Portrait">
+                      <div class="social-links">
+                        <a href="#"><i class="bi bi-instagram"></i></a>
+                        <a href="#"><i class="bi bi-twitter-x"></i></a>
+                        <a href="#"><i class="bi bi-facebook"></i></a>
+                      </div>
+                    </div>
+                    <div class="chef-info">
+                      <h4>Sophia Martinez</h4>
+                      <p class="role">Pastry Chef</p>
+                      <p class="details">"Food can never be perfect, the goal of striving for it is to make people happy."</p>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="col-md-6">
+                  <div class="chef-card" data-aos="zoom-in" data-aos-delay="250">
+                    <div class="chef-img">
+                      <img src="assets/chef4.jpeg" class="img-fluid" alt="Chef Portrait">
+                      <div class="social-links">
+                        <a href="#"><i class="bi bi-instagram"></i></a>
+                        <a href="#"><i class="bi bi-twitter-x"></i></a>
+                        <a href="#"><i class="bi bi-facebook"></i></a>
+                      </div>
+                    </div>
+                    <div class="chef-info">
+                      <h4>Marcus Chen</h4>
+                      <p class="role">Sous Chef</p>
+                      <p class="details">"Being a chef is about feeding people, which is part of the story of all humanity".</p>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="col-md-6">
+                  <div class="chef-card" data-aos="zoom-in" data-aos-delay="300">
+                    <div class="chef-img">
+                      <img src="assets/chef1.jpeg" class="img-fluid" alt="Chef Portrait">
+                      <div class="social-links">
+                        <a href="#"><i class="bi bi-instagram"></i></a>
+                        <a href="#"><i class="bi bi-twitter-x"></i></a>
+                        <a href="#"><i class="bi bi-facebook"></i></a>
+                      </div>
+                    </div>
+                    <div class="chef-info">
+                      <h4>Jonathan Williams</h4>
+                      <p class="role">Head of Bar</p>
+                      <p class="details">"Being a chef is about feeding people good food, which is part of the story of all humanity".</p>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="col-md-6">
+                  <div class="chef-card" data-aos="zoom-in" data-aos-delay="350">
+                    <div class="chef-img">
+                      <img src="assets/chef2.jpeg" class="img-fluid" alt="Chef Portrait">
+                      <div class="social-links">
+                        <a href="#"><i class="bi bi-instagram"></i></a>
+                        <a href="#"><i class="bi bi-twitter-x"></i></a>
+                        <a href="#"><i class="bi bi-facebook"></i></a>
+                      </div>
+                    </div>
+                    <div class="chef-info">
+                      <h4>Isabella Romano</h4>
+                      <p class="role">Grill Master</p>
+                      <p class="details">"Being a chef is about feeding people, which is part of the story of all humanity".</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+    </section><!-- /Chefs Section -->
+
+    <!-- Book A Table Section -->
+    <section id="book-a-table" class="book-a-table section">
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="row gy-5 mb-5">
+          <div class="col-lg-6" data-aos="fade-right" data-aos-delay="200">
+            <div class="reservation-info">
+              <div class="text-content">
+                <h3>Book Your Table</h3>
+                <p>Kindly book a table and experience explicit services from our Kibandaski we are here to serve you always,our hotel partakes 24/7 services.You are all Welcomed!!</p>
+
+                <div class="reservation-details mt-4">
+                  <div class="detail-item">
+                    <i class="bi bi-clock"></i>
+                    <div>
+                      <h5>Opening Hours</h5>
+                      <p>Monday - Friday: 11:00 AM - 11:00 PM<br>
+                        Saturday - Sunday: 10:00 AM - 12:00 AM</p>
+                    </div>
+                  </div>
+
+                  <div class="detail-item">
+                    <i class="bi bi-geo-alt"></i>
+                    <div>
+                      <h5>Location</h5>
+                      <p>Kenya,Nairobi,<br>
+                      Buruburu</p>
+                    </div>
+                  </div>
+
+                  <div class="detail-item">
+                    <i class="bi bi-telephone"></i>
+                    <div>
+                      <h5>Call Us</h5>
+                      <p>+254 117 497 162</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-6" data-aos="fade-left" data-aos-delay="300">
+            <div class="reservation-image">
+              <img src="assets/hotel.jpeg" alt="Restaurant interior" class="img-fluid rounded">
+            </div>
+          </div>
+        </div>
+
+        <div class="row">
+          <div class="col-12" data-aos="fade-up" data-aos-delay="400">
+            <div class="reservation-form-wrapper">
+              <div class="form-header">
+                <h3>Book A Table</h3>
+                <p>Please fill the form below to make a reservation</p>
+              </div>
+
+              <form action="forms/book-a-table.php" method="post" role="form" class="php-email-form mt-4">
+                <div class="row gy-4">
+                  <div class="col-lg-4 form-group">
+                    <input type="text" name="name" class="form-control" placeholder="Your Name" required="">
+                  </div>
+                  <div class="col-lg-4 form-group">
+                    <input type="email" class="form-control" name="email" placeholder="Your Email" required="">
+                  </div>
+                  <div class="col-lg-4 form-group">
+                    <input type="text" class="form-control" name="phone" placeholder="Your Phone" required="">
+                  </div>
+                  <div class="col-lg-4 form-group">
+                    <select name="people" class="form-select" required="">
+                      <option value="">Number of guests</option>
+                      <option value="1">1 Person</option>
+                      <option value="2">2 People</option>
+                      <option value="3">3 People</option>
+                      <option value="4">4 People</option>
+                      <option value="5">5 People</option>
+                      <option value="6">6+ People</option>
+                    </select>
+                  </div>
+                  <div class="col-lg-4 form-group">
+                    <input type="date" name="date" class="form-control" placeholder="Date" required="">
+                  </div>
+                  <div class="col-lg-4 form-group">
+                    <input type="time" class="form-control" name="time" id="time" placeholder="Time" required="">
+                  </div>
+
+                  <div class="form-group mt-4">
+                    <textarea class="form-control" name="message" rows="3" placeholder="Special Requests (Optional)"></textarea>
+                  </div>
+                </div>
+
+                <div class="my-3">
+                  <div class="loading">Loading</div>
+                  <div class="error-message"></div>
+                  <div class="sent-message">Your booking request was sent. We will call back or send an Email to confirm your reservation. Thank you!</div>
+                </div>
+
+                <div class="text-center mt-4">
+                  <button type="submit" class="btn-book-table">Book Now</button>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+    </section><!-- /Book A Table Section -->
+
+    <!-- Location Section -->
+    <section id="location" class="location section">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Location</h2>
+        <p>We are located in Buruburu for more info kindly contact us.</p>
+      </div><!-- End Section Title -->
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="row g-4">
+          <div class="col-lg-6" data-aos="fade-right" data-aos-delay="200">
+            <div class="map-container">
+              <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d31910.42871032633!2d36.86094817635594!3d-1.2922479665077586!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x182f13e9aaac2bd1%3A0xa05de4b5dda910a8!2sBuruburu%2C%20Nairobi!5e0!3m2!1sen!2ske!4v1770105731353!5m2!1sen!2ske" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+          </div>
+
+          <div class="col-lg-6" data-aos="fade-left" data-aos-delay="200">
+            <div class="info-container">
+              <div class="section-header">
+                <h2>Find Us</h2>
+                <p>Visit Us Today</p>
+              </div>
+
+              <div class="info-card" data-aos="fade-up" data-aos-delay="300">
+                <div class="info-icon">
+                  <i class="bi bi-geo-alt"></i>
+                </div>
+                <div class="info-content">
+                  <h3>Our Location</h3>
+                  <p>Buruburu Phase 4,Opposite Total Filling Station</p>
+                </div>
+              </div>
+
+              <div class="info-card" data-aos="fade-up" data-aos-delay="400">
+                <div class="info-icon">
+                  <i class="bi bi-telephone"></i>
+                </div>
+                <div class="info-content">
+                  <h3>Reservations</h3>
+                  <p>+1 (212) 555-7890</p>
+                  <p class="small-text">We recommend making reservations at least 48 hours in advance</p>
+                </div>
+              </div>
+
+              <div class="info-card" data-aos="fade-up" data-aos-delay="500">
+                <div class="info-icon">
+                  <i class="bi bi-clock"></i>
+                </div>
+                <div class="info-content">
+                  <h3>Hours</h3>
+                  <div class="hours-grid">
+                    <div class="day">Monday - Thursday</div>
+                    <div class="time">11:00 AM - 10:00 PM</div>
+
+                    <div class="day">Friday - Saturday</div>
+                    <div class="time">11:00 AM - 11:30 PM</div>
+
+                    <div class="day">Sunday</div>
+                    <div class="time">10:00 AM - 9:00 PM</div>
+
+                    <div class="day">Branch Hours</div>
+                    <div class="time">Sat &amp; Sun, 10:00 AM - 2:00 PM</div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="cta-wrapper" data-aos="fade-up" data-aos-delay="600">
+                <a href="#" class="btn-book">Make a Reservation</a>
+                <a href="#" class="btn-contact">Contact Us</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+    </section><!-- /Location Section -->
+
+    <!-- Events Section -->
+    <section id="events" class="events section">
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="intro-text text-center mb-5" data-aos="fade-up" data-aos-delay="150">
+          <h2>Create Unforgettable Moments</h2>
+          <p>Enjoy our services and create Unforgivable moments with you enjoy our facillities here at Kibandaski hotel.</p>
+        </div>
+
+        <div class="event-types">
+          <div class="row">
+            <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="200">
+              <div class="event-type-card">
+                <div class="icon-wrapper">
+                  <i class="bi bi-calendar-heart"></i>
+                </div>
+                <h3>Weddings &amp; Celebrations</h3>
+                <p>We carter for wedding ceremonies,ensure everyone is fed up and consider private meals for the bride and the groom.</p>
+                <span class="capacity">Up to 150 guests</span>
+              </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="250">
+              <div class="event-type-card">
+                <div class="icon-wrapper">
+                  <i class="bi bi-building"></i>
+                </div>
+                <h3>Corporate Events</h3>
+                <p>During corporate events we ensure every guest's whine glass is full and they stay hydrated during the whole function.</p>
+                <span class="capacity">Up to 100 guests</span>
+              </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="300">
+              <div class="event-type-card">
+                <div class="icon-wrapper">
+                  <i class="bi bi-people"></i>
+                </div>
+                <h3>Private Gatherings</h3>
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut elit tellus, luctus nec ullamcorper mattis.</p>
+                <span class="capacity">Up to 50 guests</span>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <div class="gallery-showcase" data-aos="fade-up" data-aos-delay="150">
+          <div class="row g-3">
+            <div class="col-lg-8">
+              <div class="main-image" data-aos="zoom-in" data-aos-delay="200">
+                <img src="assets/img/restaurant/event-1.webp" alt="Event Space" class="img-fluid">
+              </div>
+            </div>
+            <div class="col-lg-4">
+              <div class="row g-3">
+                <div class="col-lg-12 col-md-6">
+                  <div class="gallery-item" data-aos="zoom-in" data-aos-delay="250">
+                    <img src="assets/img/restaurant/event-5.webp" alt="Event" class="img-fluid">
+                  </div>
+                </div>
+                <div class="col-lg-12 col-md-6">
+                  <div class="gallery-item" data-aos="zoom-in" data-aos-delay="300">
+                    <img src="assets/img/restaurant/event-7.webp" alt="Event" class="img-fluid">
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="event-cta" data-aos="fade-up" data-aos-delay="200">
+          <div class="row align-items-center">
+            <div class="col-lg-8">
+              <h3>Ready to plan your special event?</h3>
+              <p>Do not look forwad to any other hotel we are here to serve you.Our qualified staff serve you with their knowledge in their work.Come One Come All!!</p>
+            </div>
+            <div class="col-lg-4 text-lg-end">
+              <a href="#" class="btn-reserve">Reserve Venue</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="featured-events" data-aos="fade-up" data-aos-delay="200">
+          <h3>Upcoming Featured Events</h3>
+
+          <div class="row g-4">
+            <div class="col-lg-6 col-md-6">
+              <div class="featured-event-card" data-aos="fade-up" data-aos-delay="250">
+                <div class="event-date">
+
+                  <span class="month">Jun</span>
+                  <span class="day">18</span>
+                </div>
+                <div class="event-content">
+                  <div class="event-image">
+                    <img src="assets/img/restaurant/event-3.webp" alt="Summer Wine Festival" class="img-fluid">
+                  </div>
+                  <div class="event-info">
+                    <h4>Summer Wine Festival</h4>
+                    <ul class="event-meta">
+                      <li><i class="bi bi-clock"></i> 6:00 PM - 10:00 PM</li>
+                      <li><i class="bi bi-geo-alt"></i> Garden Terrace</li>
+                    </ul>
+                    <p>We ensure you stay hydrated this is because it is our role to ensure you feel comfortable and feel the value your money towards our services.</p>
+                    <a href="#" class="btn-details">View Details</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-lg-6 col-md-6">
+              <div class="featured-event-card" data-aos="fade-up" data-aos-delay="300">
+                <div class="event-date">
+                  <span class="month">Jul</span>
+                  <span c
+ lass="day">05</span>
+                </div>
+                <div class="event-content">
+                  <div class="event-image">
+                    <img src="assets/img/restaurant/event-8.webp" alt="Gourmet Tasting Night" class="img-fluid">
+                  </div>
+                  <div class="event-info">
+                    <h4>Gourmet Tasting Night</h4>
+                    <ul class="event-meta">
+                      <li><i class="bi bi-clock"></i> 7:30 PM - 11:00 PM</li>
+                      <li><i class="bi bi-geo-alt"></i> Main Dining Hall</li>
+                    </ul>
+                    <p>Enjoy your night keeping our staff busy by providing services to you,your precious time is spent with memoriable company of our staff.Thank You.</p>
+                    <a href="#" class="btn-details">View Details</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+    </section><!-- /Events Section -->
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact section">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Contact</h2>
+        <p>For any clarification about our services kindly contact us via our office number provided above.</p>
+      </div><!-- End Section Title -->
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+        <!-- Contact Info Boxes -->
+        <div class="row gy-4 mb-5">
+          <div class="col-lg-4" data-aos="fade-up" data-aos-delay="100">
+            <div class="contact-info-box">
+              <div class="icon-box">
+                <i class="bi bi-geo-alt"></i>
+              </div>
+              <div class="info-content">
+                <h4>Our Address</h4>
+                <p>Buruburu Phase 4,Nairobi-Kenya</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-4" data-aos="fade-up" data-aos-delay="200">
+            <div class="contact-info-box">
+              <div class="icon-box">
+                <i class="bi bi-envelope"></i>
+              </div>
+              <div class="info-content">
+                <h4>Email Address</h4>
+                <p>info@mreta.com</p>
+                <p>contact@1324562.com</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-4" data-aos="fade-up" data-aos-delay="300">
+            <div class="contact-info-box">
+              <div class="icon-box">
+                <i class="bi bi-headset"station></i>
+              </div>
+              <div class="info-content">
+                <h4>Hours of Operation</h4>
+                <p>Sunday-Fri: 9 AM - 6 PM</p>
+                <p>Saturday: 9 AM - 4 PM</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Google Maps (Full Width) -->
+      <div class="map-section" data-aos="fade-up" data-aos-delay="200">
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d31910.42871032633!2d36.86094817635594!3d-1.2922479665077586!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x182f13e9aaac2bd1%3A0xa05de4b5dda910a8!2sBuruburu%2C%20Nairobi!5e0!3m2!1sen!2ske!4v1770182579415!5m2!1sen!2ske" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+
+      <!-- Contact Form Section (Overlapping) -->
+      <div class="container form-container-overlap">
+        <div class="row justify-content-center" data-aos="fade-up" data-aos-delay="300">
+          <div class="col-lg-10">
+            <div class="contact-form-wrapper">
+              <h2 class="text-center mb-4">Get in Touch</h2>
+
+              <form action="forms/contact.php" method="post" class="php-email-form">
+                <div class="row g-3">
+                  <div class="col-md-6">
+                    <div class="form-group">
+                      <div class="input-with-icon">
+                        <i class="bi bi-person"></i>
+                        <input type="text" class="form-control" name="name" placeholder="First Name" required="">
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="col-md-6">
+                    <div class="form-group">
+                      <div class="input-with-icon">
+                        <i class="bi bi-envelope"></i>
+                        <input type="email" class="form-control" name="email" placeholder="Email Address" required="">
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="col-md-12">
+                    <div class="form-group">
+                      <div class="input-with-icon">
+                        <i class="bi bi-text-left"></i>
+                        <input type="text" class="form-control" name="subject" placeholder="Subject" required="">
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="col-12">
+                    <div class="form-group">
+                      <div class="input-with-icon">
+                        <i class="bi bi-chat-dots message-icon"></i>
+                        <textarea class="form-control" name="message" placeholder="Write Message..." style="height: 180px" required=""></textarea>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="col-12">
+                    <div class="loading">Loading</div>
+                    <div class="error-message"></div>
+                    <div class="sent-message">Your message has been sent. Thank you!</div>
+                  </div>
+
+                  <div class="col-12 text-center">
+                    <button type="submit" class="btn btn-primary btn-submit">SEND MESSAGE</button>
+                  </div>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+    </section><!-- /Contact Section -->
+
+  </main>
+
+  <footer id="footer" class="footer">
+
+    <div class="container footer-top">
+      <div class="row gy-4">
+        <div class="col-lg-5 col-md-12 footer-about">
+          <a href="index.html" class="logo d-flex align-items-center">
+            <span class="sitename">NiceRestaurant</span>
+          </a>
+          <p>This is a fantastic hotel. Our rooms were very comfortable. The hotel is convenient to the central area of Helsinki as well as to the train station.</p>
+          <div class="social-links d-flex mt-4">
+            <a href=""><i class"This is a fantastic hotel. Our rooms were very comfortable. The hotel is convenient to the central area of Helsinki as well as to the train station.="bi bi-twitter-x"></i></a>
+            <a href=""><i class="bi bi-facebook"></i></a>
+            <a href=""><i class="bi bi-instagram"></i></a>
+            <a href=""><i class="bi bi-linkedin"></i></a>
+          </div>
+        </div>
+
+        <div class="col-lg-2 col-6 footer-links">
+          <h4>Useful Links</h4>
+          <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">About us</a></li>
+            <li><a href="#">Services</a></li>
+            <li><a href="#">Terms of service</a></li>
+            <li><a href="#">Privacy policy</a></li>
+          </ul>
+        </div>
+
+        <div class="col-lg-2 col-6 footer-links">
+          <h4>Our Services</h4>
+          <ul>
+            <li><a href="#">Web Design</a></li>
+            <li><a href="#">Web Development</a></li>
+            <li><a href="#">Product Management</a></li>
+            <li><a href="#">Marketing</a></li>
+            <li><a href="#">Graphic Design</a></li>
+          </ul>
+        </div>
+
+        <div class="col-lg-3 col-md-12 footer-contact text-center text-md-start">
+          <h4>Contact Us</h4>
+          <p>A108 Adam Street</p>
+          <p>New York, NY 535022</p>
+          <p>United States</p>
+          <p class="mt-4"><strong>Phone:</strong> <span>+1 5589 55488 55</span></p>
+          <p><strong>Email:</strong> <span>info@example.com</span></p>
+        </div>
+
+      </div>
+    </div>
+
+    <div class="container copyright text-center mt-4">
+      <p>© <span>Copyright</span> <strong class="px-1 sitename">NiceRestaurant</strong> <span>All Rights Reserved</span></p>
+      <div class="credits">
+        <!-- All the links in the footer should remain intact. -->
+        <!-- You can delete the links only if you've purchased the pro version. -->
+        <!-- Licensing information: https://bootstrapmade.com/license/ -->
+        <!-- Purchase the pro version with working PHP/AJAX contact form: [buy-url] -->
+        Designed by <a href="https://bootstrapmade.com/">BootstrapMade</a> | <a href="https://bootstrapmade.com/tools/">DevTools</a>
+      </div>
+    </div>
+
+  </footer>
+
+  <!-- Scroll Top -->
+  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
+
+  <!-- Preloader -->
+  <div id="preloader"></div>
+
+  <!-- Vendor JS Files -->
+  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/vendor/php-email-form/validate.js"></script>
+  <script src="assets/vendor/aos/aos.js"></script>
+  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
+  <script src="assets/vendor/purecounter/purecounter_vanilla.js"></script>
+  <script src="assets/vendor/imagesloaded/imagesloaded.pkgd.min.js"></script>
+  <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
+
+  <!-- Main JS File -->
+  <script src="assets/js/main.js"></script>
+
+</body>
+
+</html>
